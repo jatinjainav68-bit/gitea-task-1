@@ -52,3 +52,11 @@ cd gitea
 go mod download
 TAGS="bindata sqlite sqlite_unlock_notify" make build
 ./gitea web
+
+## Final Verification
+
+Gitea was successfully built from source and run locally without Docker.
+
+The application was verified at:
+
+http://localhost:3000
